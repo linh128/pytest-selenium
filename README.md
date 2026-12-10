@@ -1,9 +1,9 @@
 # automation-framework
 
-Pytest + Selenium (Page Object Model) cho https://www.saucedemo.com
+Pytest + Selenium cho https://www.saucedemo.com
 
 ## Yêu cầu
-- Python 3.13 (hoặc ghi đúng phiên bản bạn dùng)
+- Python 3.13 or higher
 - Google Chrome (Selenium tự tải driver, không cần cài chromedriver)
 
 ## Cài đặt
