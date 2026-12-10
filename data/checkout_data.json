@@ -1,0 +1,42 @@
+{
+  "customer": {
+    "first_name": "Linh",
+    "last_name": "Nguyen",
+    "postal_code": "700000"
+  },
+  "cart_products": [
+    "Sauce Labs Bolt T-Shirt",
+    "Sauce Labs Fleece Jacket",
+    "Sauce Labs Onesie",
+    "Test.allTheThings() T-Shirt (Red)"
+  ],
+  "prices": {
+    "Sauce Labs Bolt T-Shirt": 15.99,
+    "Sauce Labs Fleece Jacket": 49.99,
+    "Sauce Labs Onesie": 7.99,
+    "Test.allTheThings() T-Shirt (Red)": 15.99
+  },
+  "overview": {
+    "payment_info": "SauceCard #31337",
+    "shipping_info": "Free Pony Express Delivery!",
+    "tax_rate": 0.08,
+    "subtotal": 89.96,
+    "tax": 7.2,
+    "total": 97.16
+  },
+  "complete": {
+    "title": "Checkout: Complete!",
+    "icon": "checkmark",
+    "header": "Thank you for your order!",
+    "text": "Your order has been dispatched, and will arrive just as fast as the pony can get there!",
+    "buttons": {
+      "back_home": "Back Home",
+      "generate_pdf": "Generate PDF order"
+    }
+  },
+  "pdf": {
+    "file_pattern": "swag-labs-order-*.pdf",
+    "title": "Order Receipt",
+    "thank_you": "Thank you for your order! It has been dispatched, and will arrive just as fast as the pony can get there."
+  }
+}

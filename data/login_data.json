@@ -1,0 +1,34 @@
+{
+  "invalid_logins": [
+    {
+      "id": "wrong_password",
+      "username": "standard_user",
+      "password": "sai_mat_khau",
+      "expected_error": "do not match"
+    },
+    {
+      "id": "wrong_username",
+      "username": "user_khong_ton_tai",
+      "password": "secret_sauce",
+      "expected_error": "do not match"
+    },
+    {
+      "id": "empty_username",
+      "username": "",
+      "password": "secret_sauce",
+      "expected_error": "Username is required"
+    },
+    {
+      "id": "empty_password",
+      "username": "standard_user",
+      "password": "",
+      "expected_error": "Password is required"
+    },
+    {
+      "id": "locked_user",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expected_error": "locked out"
+    }
+  ]
+}
